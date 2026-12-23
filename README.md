@@ -51,7 +51,7 @@ Configure the ignored environment file:
 | `LINK_CLI_PATH` | Optional Link CLI executable path |
 | `RESEND_API_KEY`, `ORDER_CONFIRMATION_TO`, `ORDER_CONFIRMATION_FROM` | Restock email; Resend's default sender requires the recipient to own the Resend account |
 
-Run `npm run dev` and `npm run worker` in separate terminals. Open http://127.0.0.1:3000. Both processes read `chat-frontend/.env.local`; restart them after configuration changes.
+Run `npm run dev` and `npm run worker` in separate terminals. Open http://localhost:3000. Both processes read `chat-frontend/.env.local`; restart them after configuration changes.
 
 ## Implementation
 
