@@ -1,0 +1,11 @@
+{
+  "name": "openrouter-commerce-demo",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix chat-frontend run dev -- --hostname 127.0.0.1 --port 3000",
+    "build": "npm --prefix chat-frontend run build",
+    "test": "npm --prefix chat-frontend test",
+    "typecheck": "npm --prefix chat-frontend run typecheck",
+    "worker": "npm --prefix chat-frontend run worker"
+  }
+}

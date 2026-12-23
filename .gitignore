@@ -1,0 +1,29 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+build/
+dist/
+*.js.map
+*.tsbuildinfo
+chat-frontend/next-env.d.ts
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Durable local inventory, orders, and worker state
+.local-commerce/
+
+# Editor, OS, logs, and temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.log
+*.tmp
+.cache/
