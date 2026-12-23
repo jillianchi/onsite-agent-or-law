@@ -1,4 +1,4 @@
-# OpenRouter Commerce Demo
+# Onsite Agent with OpenRouter and Link Agent Wallet
 
 Recyclops is a Dunder Mifflin shopping assistant demonstrating multi-model inference, embedded customer checkout, and approval-based agent purchasing after restock.
 
